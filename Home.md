@@ -5,6 +5,7 @@ Welcome to the SDWebImage-About wiki!
 `参考`：SDWebImage框架github下载地址:[https://github.com/rs/SDWebImage](https://github.com/rs/SDWebImage)
 
 `注1`：该文章简单翻译了SDWebImage最新版本（3.7.3）的readMe.md，时间紧促，如有不当请指正修改，十分感激。
+
 `注2`：对该框架的学习将持续进行，在个人的[github地址](https://github.com/HanGangAndHanMeimei/SDWebImage-About)可以得到最新进展。
 
 ##Web Image
