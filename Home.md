@@ -1,6 +1,4 @@
-Welcome to the SDWebImage-About wiki!
-
-#SDWebImage ReadMe.md 文档
+#1.0 SDWebImage ReadMe.md 文档
 
 `参考`：SDWebImage框架github下载地址:[https://github.com/rs/SDWebImage](https://github.com/rs/SDWebImage)
 
@@ -173,7 +171,8 @@ SDWebimage默认情况下做了很好的缓存处理。它忽略通过HTTP服务
 2）复制所有文件到您的项目
 3）作为静态库导入项目
 ```
-
+#2.0 SDWebImage框架类
+![SDWebImage框架类](file:///Users/文顶顶/Desktop/Snip20160108_1.png)
 
 - Posted by 博客园·[文顶顶](http://www.cnblogs.com/wendingding/)
 - 联系作者 简书·[文顶顶](http://www.jianshu.com/users/c5703017b9f5/latest_articleshttp://www.jianshu.com/users/c5703017b9f5/latest_articles) 新浪微博·[文顶顶_iOS](http://weibo.com/p/1005053800117445/home?from=page_100505&mod=TAB#place)
