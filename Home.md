@@ -2,12 +2,12 @@
 
 `参考`：SDWebImage框架github下载地址:[https://github.com/rs/SDWebImage](https://github.com/rs/SDWebImage)
 
-`注1`：该文章简单翻译了SDWebImage最新版本（3.7.3）的readMe.md，时间紧促，如有不当请指正修改，十分感激。
+`注1`：该文章简单翻译了SDWebImage最新版本（3.8.1）的readMe.md，时间紧促，如有不当请指正修改，十分感激。
 
 `注2`：对该框架的学习将持续进行，在个人的[github地址](https://github.com/HanGangAndHanMeimei/SDWebImage-About)可以得到最新进展。
 
 ##Web Image
-版本`3.7.3`|平台`iOS`|开源协议`MIT`|
+版本`3.8.1`|平台`iOS`|开源协议`MIT`|
 
 该库为UIImageView提供了一个分类来处理远程图片资源的加载。
 
@@ -26,7 +26,7 @@
     11）使用GCD和ARC
     12）支持Arm64架构
 
-`注`：SDWebimage3.0版本并没有完全向后兼容2.0版本且要求的最低配置为iOS5.1.1版本。如果你需要在iOS5.0以前的版本使用，那么请您使用2.0版本。
+`注`：SDWebimage3.8版本要求iOS系统版本为iOS7.0或以上（因为内部使用了NSURLSession）。3.0~3.7版本要求iOS系统版本为iOS5.1.1以上。如果你需要在iOS5.0以前的版本使用，那么请您使用2.0版本。
 
 `How is SDWebImage better than X?`
 
